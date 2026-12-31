@@ -3,7 +3,7 @@ import SwiftUI
 struct ContentView: View {
     var body: some View {
         VStack(spacing: 0) {
-            // 標題固定在捲動區域外
+            // 標題固定
             HStack(spacing: 32) {
                 Image(systemName: "arrow.left")
                 Text("觀察記錄").font(.title2)
